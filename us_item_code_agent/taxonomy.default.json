@@ -1,0 +1,1554 @@
+{
+  "name": "massive_form_8k_disclosure_taxonomy",
+  "description": "Formal Massive disclosure taxonomy for fine-grained Form 8-K event tagging, version 1.0.",
+  "source": "Massive /stocks/taxonomies/vX/disclosures API",
+  "events": [
+    {
+      "event_type": "ceo_appointment",
+      "category": "leadership_and_governance",
+      "item_codes": [],
+      "definition": "New CEO appointment with background, employment terms, and compensation.",
+      "positive_terms": [
+        "ceo appointment"
+      ],
+      "required_terms": [],
+      "primary_category": "leadership_and_governance",
+      "secondary_category": "executive_leadership",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "ceo_departure",
+      "category": "leadership_and_governance",
+      "item_codes": [],
+      "definition": "CEO departure, resignation, retirement, termination, or death with circumstances and transition.",
+      "positive_terms": [
+        "ceo departure"
+      ],
+      "required_terms": [],
+      "primary_category": "leadership_and_governance",
+      "secondary_category": "executive_leadership",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "cfo_appointment",
+      "category": "leadership_and_governance",
+      "item_codes": [],
+      "definition": "New CFO appointment with background, terms, and transition timeline.",
+      "positive_terms": [
+        "cfo appointment"
+      ],
+      "required_terms": [],
+      "primary_category": "leadership_and_governance",
+      "secondary_category": "executive_leadership",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "cfo_departure",
+      "category": "leadership_and_governance",
+      "item_codes": [],
+      "definition": "CFO departure with circumstances and transition arrangements.",
+      "positive_terms": [
+        "cfo departure"
+      ],
+      "required_terms": [],
+      "primary_category": "leadership_and_governance",
+      "secondary_category": "executive_leadership",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "executive_officer_appointment",
+      "category": "leadership_and_governance",
+      "item_codes": [],
+      "definition": "Other named executive officer appointment with position and terms.",
+      "positive_terms": [
+        "executive officer appointment"
+      ],
+      "required_terms": [],
+      "primary_category": "leadership_and_governance",
+      "secondary_category": "executive_leadership",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "executive_officer_departure",
+      "category": "leadership_and_governance",
+      "item_codes": [],
+      "definition": "Other named executive officer departure with circumstances.",
+      "positive_terms": [
+        "executive officer departure"
+      ],
+      "required_terms": [],
+      "primary_category": "leadership_and_governance",
+      "secondary_category": "executive_leadership",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "executive_compensation_change",
+      "category": "leadership_and_governance",
+      "item_codes": [],
+      "definition": "Material executive or director compensation changes including new employment agreements, amendments, severance, change-in-control provisions, or equity awards. Consolidates all compensation-related events into a single tag.",
+      "positive_terms": [
+        "executive compensation change"
+      ],
+      "required_terms": [],
+      "primary_category": "leadership_and_governance",
+      "secondary_category": "executive_leadership",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "director_appointment",
+      "category": "leadership_and_governance",
+      "item_codes": [],
+      "definition": "New director election or appointment with background, qualifications, and committee assignments.",
+      "positive_terms": [
+        "director appointment"
+      ],
+      "required_terms": [],
+      "primary_category": "leadership_and_governance",
+      "secondary_category": "board_of_directors",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "director_departure",
+      "category": "leadership_and_governance",
+      "item_codes": [],
+      "definition": "Director resignation, removal, retirement, or decision not to stand for re-election, including any disagreements causing departure.",
+      "positive_terms": [
+        "director departure"
+      ],
+      "required_terms": [],
+      "primary_category": "leadership_and_governance",
+      "secondary_category": "board_of_directors",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "control_acquisition",
+      "category": "leadership_and_governance",
+      "item_codes": [],
+      "definition": "Acquisition of controlling interest by new shareholder, investor group, or entity.",
+      "positive_terms": [
+        "control acquisition"
+      ],
+      "required_terms": [],
+      "primary_category": "leadership_and_governance",
+      "secondary_category": "corporate_control",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "control_disposition",
+      "category": "leadership_and_governance",
+      "item_codes": [],
+      "definition": "Loss of controlling interest through sale, dilution, or other transaction.",
+      "positive_terms": [
+        "control disposition"
+      ],
+      "required_terms": [],
+      "primary_category": "leadership_and_governance",
+      "secondary_category": "corporate_control",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "going_private_transaction",
+      "category": "leadership_and_governance",
+      "item_codes": [],
+      "definition": "Going-private, management buyout, or similar transaction ending public trading.",
+      "positive_terms": [
+        "going private transaction"
+      ],
+      "required_terms": [],
+      "primary_category": "leadership_and_governance",
+      "secondary_category": "corporate_control",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "reverse_merger",
+      "category": "leadership_and_governance",
+      "item_codes": [],
+      "definition": "Reverse merger where private operating company merges with public shell, becoming publicly traded. Includes shell company status changes.",
+      "positive_terms": [
+        "reverse merger"
+      ],
+      "required_terms": [],
+      "primary_category": "leadership_and_governance",
+      "secondary_category": "corporate_control",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "charter_amendment",
+      "category": "leadership_and_governance",
+      "item_codes": [],
+      "definition": "Certificate or articles of incorporation amendment, including changes to shareholder voting, dividend, or liquidation rights. Use this for the governance action; use preferred_stock_modification for preferred-specific term changes.",
+      "positive_terms": [
+        "charter amendment"
+      ],
+      "required_terms": [],
+      "primary_category": "leadership_and_governance",
+      "secondary_category": "governance_documents",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "bylaw_amendment",
+      "category": "leadership_and_governance",
+      "item_codes": [],
+      "definition": "Bylaw amendment with nature of changes and impact on governance or shareholder rights.",
+      "positive_terms": [
+        "bylaw amendment"
+      ],
+      "required_terms": [],
+      "primary_category": "leadership_and_governance",
+      "secondary_category": "governance_documents",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "code_of_ethics_change",
+      "category": "leadership_and_governance",
+      "item_codes": [],
+      "definition": "Code of ethics amendment or waiver for principal executive, financial, or accounting officers.",
+      "positive_terms": [
+        "code of ethics change"
+      ],
+      "required_terms": [],
+      "primary_category": "leadership_and_governance",
+      "secondary_category": "governance_documents",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "shareholder_rights_plan",
+      "category": "leadership_and_governance",
+      "item_codes": [],
+      "definition": "Adoption, amendment, or termination of a shareholder rights plan (poison pill) or similar anti-takeover mechanism.",
+      "positive_terms": [
+        "shareholder rights plan"
+      ],
+      "required_terms": [],
+      "primary_category": "leadership_and_governance",
+      "secondary_category": "governance_documents",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "preferred_stock_modification",
+      "category": "leadership_and_governance",
+      "item_codes": [],
+      "definition": "Material modification of preferred stock terms including conversion, dividend, redemption, or voting provisions.",
+      "positive_terms": [
+        "preferred stock modification"
+      ],
+      "required_terms": [],
+      "primary_category": "leadership_and_governance",
+      "secondary_category": "governance_documents",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "fiscal_year_change",
+      "category": "leadership_and_governance",
+      "item_codes": [],
+      "definition": "Fiscal year end change with old and new dates, transition period, and rationale.",
+      "positive_terms": [
+        "fiscal year change"
+      ],
+      "required_terms": [],
+      "primary_category": "leadership_and_governance",
+      "secondary_category": "governance_documents",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "quarterly_earnings",
+      "category": "financial_results",
+      "item_codes": [],
+      "definition": "Quarterly financial results including revenue, net income, EPS, and key operating metrics with management commentary.",
+      "positive_terms": [
+        "quarterly earnings"
+      ],
+      "required_terms": [],
+      "primary_category": "financial_results",
+      "secondary_category": "earnings_and_performance",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "annual_earnings",
+      "category": "financial_results",
+      "item_codes": [],
+      "definition": "Annual financial results with year-over-year comparisons, key metrics, and forward outlook.",
+      "positive_terms": [
+        "annual earnings"
+      ],
+      "required_terms": [],
+      "primary_category": "financial_results",
+      "secondary_category": "earnings_and_performance",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "preliminary_results",
+      "category": "financial_results",
+      "item_codes": [],
+      "definition": "Preliminary or unaudited financial results before formal statement preparation.",
+      "positive_terms": [
+        "preliminary results"
+      ],
+      "required_terms": [],
+      "primary_category": "financial_results",
+      "secondary_category": "earnings_and_performance",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "nav_per_share",
+      "category": "financial_results",
+      "item_codes": [],
+      "definition": "Net asset value per share for BDCs, closed-end funds, interval funds, or non-traded REITs.",
+      "positive_terms": [
+        "nav per share"
+      ],
+      "required_terms": [],
+      "primary_category": "financial_results",
+      "secondary_category": "earnings_and_performance",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "guidance_issuance_or_update",
+      "category": "financial_results",
+      "item_codes": [],
+      "definition": "Issuance, revision, or reaffirmation of financial guidance including revenue projections, earnings estimates, and key metric forecasts. Consolidates all guidance-related disclosures regardless of disclosure mechanism.",
+      "positive_terms": [
+        "guidance issuance or update"
+      ],
+      "required_terms": [],
+      "primary_category": "financial_results",
+      "secondary_category": "guidance_and_outlook",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "guidance_withdrawal",
+      "category": "financial_results",
+      "item_codes": [],
+      "definition": "Withdrawal or suspension of previously issued financial guidance.",
+      "positive_terms": [
+        "guidance withdrawal"
+      ],
+      "required_terms": [],
+      "primary_category": "financial_results",
+      "secondary_category": "guidance_and_outlook",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "goodwill_impairment",
+      "category": "financial_results",
+      "item_codes": [],
+      "definition": "Goodwill impairment charge when carrying value exceeds fair value, with amount and affected reporting unit.",
+      "positive_terms": [
+        "goodwill impairment"
+      ],
+      "required_terms": [],
+      "primary_category": "financial_results",
+      "secondary_category": "impairments_and_charges",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "asset_impairment",
+      "category": "financial_results",
+      "item_codes": [],
+      "definition": "Long-lived or intangible asset impairment or write-down with asset nature and circumstances.",
+      "positive_terms": [
+        "asset impairment"
+      ],
+      "required_terms": [],
+      "primary_category": "financial_results",
+      "secondary_category": "impairments_and_charges",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "investment_impairment",
+      "category": "financial_results",
+      "item_codes": [],
+      "definition": "Other-than-temporary impairment on investments or securities with amount and nature.",
+      "positive_terms": [
+        "investment impairment"
+      ],
+      "required_terms": [],
+      "primary_category": "financial_results",
+      "secondary_category": "impairments_and_charges",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "material_charge_or_gain",
+      "category": "financial_results",
+      "item_codes": [],
+      "definition": "Material nonrecurring charges, gains, or unusual items significantly affecting results (e.g., restructuring charges, legal settlements, one-time gains).",
+      "positive_terms": [
+        "material charge or gain"
+      ],
+      "required_terms": [],
+      "primary_category": "financial_results",
+      "secondary_category": "impairments_and_charges",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "financial_restatement",
+      "category": "financial_results",
+      "item_codes": [],
+      "definition": "Prior financial statements should not be relied upon due to material errors requiring restatement.",
+      "positive_terms": [
+        "financial restatement"
+      ],
+      "required_terms": [],
+      "primary_category": "financial_results",
+      "secondary_category": "financial_integrity",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "accounting_error_correction",
+      "category": "financial_results",
+      "item_codes": [],
+      "definition": "Material accounting error correction not requiring full restatement but requiring disclosure.",
+      "positive_terms": [
+        "accounting error correction"
+      ],
+      "required_terms": [],
+      "primary_category": "financial_results",
+      "secondary_category": "financial_integrity",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "audit_opinion_withdrawal",
+      "category": "financial_results",
+      "item_codes": [],
+      "definition": "Withdrawal of auditor opinion on prior statements requiring reissuance.",
+      "positive_terms": [
+        "audit opinion withdrawal"
+      ],
+      "required_terms": [],
+      "primary_category": "financial_results",
+      "secondary_category": "financial_integrity",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "internal_control_weakness",
+      "category": "financial_results",
+      "item_codes": [],
+      "definition": "Material weakness in internal control over financial reporting requiring disclosure and remediation.",
+      "positive_terms": [
+        "internal control weakness"
+      ],
+      "required_terms": [],
+      "primary_category": "financial_results",
+      "secondary_category": "financial_integrity",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "acquisition_agreement",
+      "category": "strategic_transactions",
+      "item_codes": [],
+      "definition": "Definitive agreement to acquire a business, subsidiary, or division, specifying price, financing, and conditions.",
+      "positive_terms": [
+        "acquisition agreement"
+      ],
+      "required_terms": [],
+      "primary_category": "strategic_transactions",
+      "secondary_category": "deal_agreements",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "merger_agreement",
+      "category": "strategic_transactions",
+      "item_codes": [],
+      "definition": "Definitive merger or business combination agreement with exchange ratios and terms.",
+      "positive_terms": [
+        "merger agreement"
+      ],
+      "required_terms": [],
+      "primary_category": "strategic_transactions",
+      "secondary_category": "deal_agreements",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "divestiture_agreement",
+      "category": "strategic_transactions",
+      "item_codes": [],
+      "definition": "Definitive agreement to sell a business unit, subsidiary, or product line.",
+      "positive_terms": [
+        "divestiture agreement"
+      ],
+      "required_terms": [],
+      "primary_category": "strategic_transactions",
+      "secondary_category": "deal_agreements",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "joint_venture_agreement",
+      "category": "strategic_transactions",
+      "item_codes": [],
+      "definition": "Joint venture, partnership, or collaboration agreement defining shared activities and governance.",
+      "positive_terms": [
+        "joint venture agreement"
+      ],
+      "required_terms": [],
+      "primary_category": "strategic_transactions",
+      "secondary_category": "deal_agreements",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "licensing_agreement",
+      "category": "strategic_transactions",
+      "item_codes": [],
+      "definition": "Licensing or technology transfer agreement for patents, trademarks, or proprietary technology.",
+      "positive_terms": [
+        "licensing agreement"
+      ],
+      "required_terms": [],
+      "primary_category": "strategic_transactions",
+      "secondary_category": "deal_agreements",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "acquisition_completion",
+      "category": "strategic_transactions",
+      "item_codes": [],
+      "definition": "Completed business acquisition with final purchase price, financing, and integration plans.",
+      "positive_terms": [
+        "acquisition completion"
+      ],
+      "required_terms": [],
+      "primary_category": "strategic_transactions",
+      "secondary_category": "deal_completions",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "merger_completion",
+      "category": "strategic_transactions",
+      "item_codes": [],
+      "definition": "Completed merger or business combination with resulting ownership structure.",
+      "positive_terms": [
+        "merger completion"
+      ],
+      "required_terms": [],
+      "primary_category": "strategic_transactions",
+      "secondary_category": "deal_completions",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "divestiture_completion",
+      "category": "strategic_transactions",
+      "item_codes": [],
+      "definition": "Completed sale or divestiture with proceeds, gain/loss, and strategic rationale.",
+      "positive_terms": [
+        "divestiture completion"
+      ],
+      "required_terms": [],
+      "primary_category": "strategic_transactions",
+      "secondary_category": "deal_completions",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "spinoff_completion",
+      "category": "strategic_transactions",
+      "item_codes": [],
+      "definition": "Completed spinoff, split-off, or separation creating independent entity with distribution details.",
+      "positive_terms": [
+        "spinoff completion"
+      ],
+      "required_terms": [],
+      "primary_category": "strategic_transactions",
+      "secondary_category": "deal_completions",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "asset_purchase_or_sale",
+      "category": "strategic_transactions",
+      "item_codes": [],
+      "definition": "Completed purchase or sale of significant individual assets (real estate, equipment, IP) outside ordinary course.",
+      "positive_terms": [
+        "asset purchase or sale"
+      ],
+      "required_terms": [],
+      "primary_category": "strategic_transactions",
+      "secondary_category": "deal_completions",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "deal_termination",
+      "category": "strategic_transactions",
+      "item_codes": [],
+      "definition": "Termination, expiration, or non-renewal of a material agreement due to term completion, mutual agreement, or exercise of termination rights.",
+      "positive_terms": [
+        "deal termination"
+      ],
+      "required_terms": [],
+      "primary_category": "strategic_transactions",
+      "secondary_category": "deal_terminations",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "deal_breach_default",
+      "category": "strategic_transactions",
+      "item_codes": [],
+      "definition": "Termination of a material agreement due to breach or default, with associated penalties or disputes.",
+      "positive_terms": [
+        "deal breach default"
+      ],
+      "required_terms": [],
+      "primary_category": "strategic_transactions",
+      "secondary_category": "deal_terminations",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "deal_withdrawal",
+      "category": "strategic_transactions",
+      "item_codes": [],
+      "definition": "Withdrawal from or cancellation of a pending agreement before completion, with rationale and any fees.",
+      "positive_terms": [
+        "deal withdrawal"
+      ],
+      "required_terms": [],
+      "primary_category": "strategic_transactions",
+      "secondary_category": "deal_terminations",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "debt_issuance",
+      "category": "capital_and_financing",
+      "item_codes": [],
+      "definition": "Bonds, notes, or debentures issuance with principal, rate, maturity, covenants, and use of proceeds.",
+      "positive_terms": [
+        "debt issuance"
+      ],
+      "required_terms": [],
+      "primary_category": "capital_and_financing",
+      "secondary_category": "debt_activity",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "credit_facility",
+      "category": "capital_and_financing",
+      "item_codes": [],
+      "definition": "Credit agreement, loan facility, or revolving credit arrangement. Includes amendments modifying capacity, rates, covenants, or maturity.",
+      "positive_terms": [
+        "credit facility"
+      ],
+      "required_terms": [],
+      "primary_category": "capital_and_financing",
+      "secondary_category": "debt_activity",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "credit_facility_draw",
+      "category": "capital_and_financing",
+      "item_codes": [],
+      "definition": "Borrowing under existing credit facilities or term loans with amount and purpose.",
+      "positive_terms": [
+        "credit facility draw"
+      ],
+      "required_terms": [],
+      "primary_category": "capital_and_financing",
+      "secondary_category": "debt_activity",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "debt_retirement",
+      "category": "capital_and_financing",
+      "item_codes": [],
+      "definition": "Purchase, redemption, tender, or early retirement of outstanding debt securities.",
+      "positive_terms": [
+        "debt retirement"
+      ],
+      "required_terms": [],
+      "primary_category": "capital_and_financing",
+      "secondary_category": "debt_activity",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "guarantee_or_letter_of_credit",
+      "category": "capital_and_financing",
+      "item_codes": [],
+      "definition": "Issuance or release of guarantees, letters of credit, or keepwell agreements.",
+      "positive_terms": [
+        "guarantee or letter of credit"
+      ],
+      "required_terms": [],
+      "primary_category": "capital_and_financing",
+      "secondary_category": "debt_activity",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "off_balance_sheet_arrangement",
+      "category": "capital_and_financing",
+      "item_codes": [],
+      "definition": "Off-balance sheet obligations including VIEs, synthetic leases, or structured finance with real exposure.",
+      "positive_terms": [
+        "off balance sheet arrangement"
+      ],
+      "required_terms": [],
+      "primary_category": "capital_and_financing",
+      "secondary_category": "debt_activity",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "debt_acceleration",
+      "category": "capital_and_financing",
+      "item_codes": [],
+      "definition": "Events triggering debt acceleration, interest rate increases, or debt term modifications.",
+      "positive_terms": [
+        "debt acceleration"
+      ],
+      "required_terms": [],
+      "primary_category": "capital_and_financing",
+      "secondary_category": "debt_distress",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "covenant_violation",
+      "category": "capital_and_financing",
+      "item_codes": [],
+      "definition": "Breach or anticipated breach of financial covenants, with waivers obtained or amendments to cure.",
+      "positive_terms": [
+        "covenant violation"
+      ],
+      "required_terms": [],
+      "primary_category": "capital_and_financing",
+      "secondary_category": "debt_distress",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "payment_default",
+      "category": "capital_and_financing",
+      "item_codes": [],
+      "definition": "Actual failure to make required principal or interest payment on outstanding debt.",
+      "positive_terms": [
+        "payment default"
+      ],
+      "required_terms": [],
+      "primary_category": "capital_and_financing",
+      "secondary_category": "debt_distress",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "rating_downgrade_trigger",
+      "category": "capital_and_financing",
+      "item_codes": [],
+      "definition": "Credit rating downgrade triggering contractual consequences (increased rates, collateral, acceleration).",
+      "positive_terms": [
+        "rating downgrade trigger"
+      ],
+      "required_terms": [],
+      "primary_category": "capital_and_financing",
+      "secondary_category": "debt_distress",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "public_offering",
+      "category": "capital_and_financing",
+      "item_codes": [],
+      "definition": "Public equity offering or registered direct offering with underwriting terms.",
+      "positive_terms": [
+        "public offering"
+      ],
+      "required_terms": [],
+      "primary_category": "capital_and_financing",
+      "secondary_category": "equity_activity",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "private_placement",
+      "category": "capital_and_financing",
+      "item_codes": [],
+      "definition": "Private placement of unregistered equity to accredited investors or QIBs, with terms and registration rights.",
+      "positive_terms": [
+        "private placement"
+      ],
+      "required_terms": [],
+      "primary_category": "capital_and_financing",
+      "secondary_category": "equity_activity",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "pipe_transaction",
+      "category": "capital_and_financing",
+      "item_codes": [],
+      "definition": "PIPE transaction involving unregistered securities at market discount with registration rights.",
+      "positive_terms": [
+        "pipe transaction"
+      ],
+      "required_terms": [],
+      "primary_category": "capital_and_financing",
+      "secondary_category": "equity_activity",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "warrant_or_conversion",
+      "category": "capital_and_financing",
+      "item_codes": [],
+      "definition": "Unregistered securities from warrant/option exercise or convertible security conversion.",
+      "positive_terms": [
+        "warrant or conversion"
+      ],
+      "required_terms": [],
+      "primary_category": "capital_and_financing",
+      "secondary_category": "equity_activity",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "equity_compensation_grant",
+      "category": "capital_and_financing",
+      "item_codes": [],
+      "definition": "Unregistered securities under equity compensation plans for employees, directors, or consultants.",
+      "positive_terms": [
+        "equity compensation grant"
+      ],
+      "required_terms": [],
+      "primary_category": "capital_and_financing",
+      "secondary_category": "equity_activity",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "acquisition_consideration_shares",
+      "category": "capital_and_financing",
+      "item_codes": [],
+      "definition": "Unregistered securities issued as merger or acquisition consideration.",
+      "positive_terms": [
+        "acquisition consideration shares"
+      ],
+      "required_terms": [],
+      "primary_category": "capital_and_financing",
+      "secondary_category": "equity_activity",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "rights_offering",
+      "category": "capital_and_financing",
+      "item_codes": [],
+      "definition": "Rights offering to existing shareholders to purchase additional shares at a discount.",
+      "positive_terms": [
+        "rights offering"
+      ],
+      "required_terms": [],
+      "primary_category": "capital_and_financing",
+      "secondary_category": "equity_activity",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "underwriting_agreement",
+      "category": "capital_and_financing",
+      "item_codes": [],
+      "definition": "Underwriting or placement agent agreement for securities distribution in offerings.",
+      "positive_terms": [
+        "underwriting agreement"
+      ],
+      "required_terms": [],
+      "primary_category": "capital_and_financing",
+      "secondary_category": "equity_activity",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "dividend_declaration",
+      "category": "capital_and_financing",
+      "item_codes": [],
+      "definition": "Cash dividend, special dividend, or distribution declaration with amount, record date, and payment date.",
+      "positive_terms": [
+        "dividend declaration"
+      ],
+      "required_terms": [],
+      "primary_category": "capital_and_financing",
+      "secondary_category": "shareholder_returns",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "dividend_policy_change",
+      "category": "capital_and_financing",
+      "item_codes": [],
+      "definition": "Material change to dividend policy including suspension, reduction, or significant increase.",
+      "positive_terms": [
+        "dividend policy change"
+      ],
+      "required_terms": [],
+      "primary_category": "capital_and_financing",
+      "secondary_category": "shareholder_returns",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "share_repurchase_program",
+      "category": "capital_and_financing",
+      "item_codes": [],
+      "definition": "Share buyback program authorization, expansion, or update with amount and timing.",
+      "positive_terms": [
+        "share repurchase program"
+      ],
+      "required_terms": [],
+      "primary_category": "capital_and_financing",
+      "secondary_category": "shareholder_returns",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "tender_offer",
+      "category": "capital_and_financing",
+      "item_codes": [],
+      "definition": "Tender offer to acquire outstanding securities (equity, debt, or trust preferred) with pricing and conditions.",
+      "positive_terms": [
+        "tender offer"
+      ],
+      "required_terms": [],
+      "primary_category": "capital_and_financing",
+      "secondary_category": "shareholder_returns",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "stock_split",
+      "category": "capital_and_financing",
+      "item_codes": [],
+      "definition": "Forward or reverse stock split with ratio, dates, and share impact.",
+      "positive_terms": [
+        "stock split"
+      ],
+      "required_terms": [],
+      "primary_category": "capital_and_financing",
+      "secondary_category": "shareholder_returns",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "credit_rating_change",
+      "category": "capital_and_financing",
+      "item_codes": [],
+      "definition": "Credit rating upgrade, downgrade, outlook modification, or watch placement by rating agencies.",
+      "positive_terms": [
+        "credit rating change"
+      ],
+      "required_terms": [],
+      "primary_category": "capital_and_financing",
+      "secondary_category": "credit_ratings",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "restructuring_plan",
+      "category": "operations_and_strategy",
+      "item_codes": [],
+      "definition": "Restructuring or cost reduction initiative with expected charges, timeline, and anticipated savings.",
+      "positive_terms": [
+        "restructuring plan"
+      ],
+      "required_terms": [],
+      "primary_category": "operations_and_strategy",
+      "secondary_category": "restructuring",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "facility_closure",
+      "category": "operations_and_strategy",
+      "item_codes": [],
+      "definition": "Facility closures, consolidations, or relocations with locations, employees, and charges.",
+      "positive_terms": [
+        "facility closure"
+      ],
+      "required_terms": [],
+      "primary_category": "operations_and_strategy",
+      "secondary_category": "restructuring",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "workforce_reduction",
+      "category": "operations_and_strategy",
+      "item_codes": [],
+      "definition": "Significant layoffs, RIFs, or voluntary separation programs with positions, severance, and timeline.",
+      "positive_terms": [
+        "workforce reduction"
+      ],
+      "required_terms": [],
+      "primary_category": "operations_and_strategy",
+      "secondary_category": "restructuring",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "business_line_exit",
+      "category": "operations_and_strategy",
+      "item_codes": [],
+      "definition": "Decision to exit or discontinue a business line, product category, or market segment.",
+      "positive_terms": [
+        "business line exit"
+      ],
+      "required_terms": [],
+      "primary_category": "operations_and_strategy",
+      "secondary_category": "restructuring",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "significant_contract_award",
+      "category": "operations_and_strategy",
+      "item_codes": [],
+      "definition": "Material contract win or commercial agreement outside ordinary course affecting future revenues.",
+      "positive_terms": [
+        "significant contract award"
+      ],
+      "required_terms": [],
+      "primary_category": "operations_and_strategy",
+      "secondary_category": "business_developments",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "product_or_service_launch",
+      "category": "operations_and_strategy",
+      "item_codes": [],
+      "definition": "Significant new product, service offering, or technology development affecting future performance.",
+      "positive_terms": [
+        "product or service launch"
+      ],
+      "required_terms": [],
+      "primary_category": "operations_and_strategy",
+      "secondary_category": "business_developments",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "clinical_trial_results",
+      "category": "operations_and_strategy",
+      "item_codes": [],
+      "definition": "Clinical trial data for pharma, biotech, or medical devices including efficacy and safety findings.",
+      "positive_terms": [
+        "clinical trial results"
+      ],
+      "required_terms": [],
+      "primary_category": "operations_and_strategy",
+      "secondary_category": "business_developments",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "patent_milestone",
+      "category": "operations_and_strategy",
+      "item_codes": [],
+      "definition": "Patent grants, issuances, or significant IP milestones from USPTO or international offices.",
+      "positive_terms": [
+        "patent milestone"
+      ],
+      "required_terms": [],
+      "primary_category": "operations_and_strategy",
+      "secondary_category": "business_developments",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "regulatory_decision",
+      "category": "operations_and_strategy",
+      "item_codes": [],
+      "definition": "Regulatory approvals, rejections, complete response letters, or information requests from FDA, EPA, or other agencies.",
+      "positive_terms": [
+        "regulatory decision"
+      ],
+      "required_terms": [],
+      "primary_category": "operations_and_strategy",
+      "secondary_category": "business_developments",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "strategic_initiative",
+      "category": "operations_and_strategy",
+      "item_codes": [],
+      "definition": "Strategic plans, business transformation, or market entry/exit that represent material changes to business direction.",
+      "positive_terms": [
+        "strategic initiative"
+      ],
+      "required_terms": [],
+      "primary_category": "operations_and_strategy",
+      "secondary_category": "business_developments",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "esg_sustainability_commitment",
+      "category": "operations_and_strategy",
+      "item_codes": [],
+      "definition": "Material ESG initiative, sustainability target, or environmental/social development the company considers significant.",
+      "positive_terms": [
+        "esg sustainability commitment"
+      ],
+      "required_terms": [],
+      "primary_category": "operations_and_strategy",
+      "secondary_category": "business_developments",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "supply_or_distribution_agreement",
+      "category": "operations_and_strategy",
+      "item_codes": [],
+      "definition": "Material supply, distribution, or purchasing commitment establishing long-term obligations.",
+      "positive_terms": [
+        "supply or distribution agreement"
+      ],
+      "required_terms": [],
+      "primary_category": "operations_and_strategy",
+      "secondary_category": "material_agreements",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "lease_agreement",
+      "category": "operations_and_strategy",
+      "item_codes": [],
+      "definition": "Significant lease for real property, equipment, or facilities including operating, finance, and sale-leaseback.",
+      "positive_terms": [
+        "lease agreement"
+      ],
+      "required_terms": [],
+      "primary_category": "operations_and_strategy",
+      "secondary_category": "material_agreements",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "settlement_agreement",
+      "category": "operations_and_strategy",
+      "item_codes": [],
+      "definition": "Settlement resolving material litigation, regulatory proceedings, or disputes. Use this instead of material_litigation when the event is the settlement itself.",
+      "positive_terms": [
+        "settlement agreement"
+      ],
+      "required_terms": [],
+      "primary_category": "operations_and_strategy",
+      "secondary_category": "material_agreements",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "partnership_or_collaboration",
+      "category": "operations_and_strategy",
+      "item_codes": [],
+      "definition": "Partnership, collaboration, or commercial relationship agreement affecting operations or competitive position.",
+      "positive_terms": [
+        "partnership or collaboration"
+      ],
+      "required_terms": [],
+      "primary_category": "operations_and_strategy",
+      "secondary_category": "material_agreements",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "material_litigation",
+      "category": "risk_events",
+      "item_codes": [],
+      "definition": "Significant litigation updates, outcomes, or judgments not covered by settlement_agreement.",
+      "positive_terms": [
+        "material litigation"
+      ],
+      "required_terms": [],
+      "primary_category": "risk_events",
+      "secondary_category": "legal_proceedings",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "class_action_filing",
+      "category": "risk_events",
+      "item_codes": [],
+      "definition": "Class action lawsuit filed against the company with claims and potential exposure.",
+      "positive_terms": [
+        "class action filing"
+      ],
+      "required_terms": [],
+      "primary_category": "risk_events",
+      "secondary_category": "legal_proceedings",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "regulatory_investigation",
+      "category": "risk_events",
+      "item_codes": [],
+      "definition": "SEC, DOJ, or other regulatory investigation, Wells notice, or enforcement action.",
+      "positive_terms": [
+        "regulatory investigation"
+      ],
+      "required_terms": [],
+      "primary_category": "risk_events",
+      "secondary_category": "legal_proceedings",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "voluntary_bankruptcy",
+      "category": "risk_events",
+      "item_codes": [],
+      "definition": "Voluntary bankruptcy filing (Chapter 7, 11, 15) with circumstances and expected impact.",
+      "positive_terms": [
+        "voluntary bankruptcy"
+      ],
+      "required_terms": [],
+      "primary_category": "risk_events",
+      "secondary_category": "bankruptcy_and_insolvency",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "involuntary_bankruptcy",
+      "category": "risk_events",
+      "item_codes": [],
+      "definition": "Involuntary bankruptcy petition by creditors with petitioner identity and amounts.",
+      "positive_terms": [
+        "involuntary bankruptcy"
+      ],
+      "required_terms": [],
+      "primary_category": "risk_events",
+      "secondary_category": "bankruptcy_and_insolvency",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "receivership_appointment",
+      "category": "risk_events",
+      "item_codes": [],
+      "definition": "Appointment of receiver, trustee, or conservator to control assets with scope and duration.",
+      "positive_terms": [
+        "receivership appointment"
+      ],
+      "required_terms": [],
+      "primary_category": "risk_events",
+      "secondary_category": "bankruptcy_and_insolvency",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "bankruptcy_emergence",
+      "category": "risk_events",
+      "item_codes": [],
+      "definition": "Confirmation of reorganization plan or emergence from bankruptcy with creditor treatment and new capital structure.",
+      "positive_terms": [
+        "bankruptcy emergence"
+      ],
+      "required_terms": [],
+      "primary_category": "risk_events",
+      "secondary_category": "bankruptcy_and_insolvency",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "going_concern",
+      "category": "risk_events",
+      "item_codes": [],
+      "definition": "Going concern doubt expressed by auditors or management, substantial doubt about ability to continue operations.",
+      "positive_terms": [
+        "going concern"
+      ],
+      "required_terms": [],
+      "primary_category": "risk_events",
+      "secondary_category": "bankruptcy_and_insolvency",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "cybersecurity_incident",
+      "category": "risk_events",
+      "item_codes": [],
+      "definition": "Material cybersecurity incident, data breach, ransomware, or information security event affecting systems or data.",
+      "positive_terms": [
+        "cybersecurity incident"
+      ],
+      "required_terms": [],
+      "primary_category": "risk_events",
+      "secondary_category": "security_and_safety",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "natural_disaster_impact",
+      "category": "risk_events",
+      "item_codes": [],
+      "definition": "Natural disaster, catastrophic event, or force majeure impact on operations, facilities, or financial condition.",
+      "positive_terms": [
+        "natural disaster impact"
+      ],
+      "required_terms": [],
+      "primary_category": "risk_events",
+      "secondary_category": "security_and_safety",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "mine_safety_violation",
+      "category": "risk_events",
+      "item_codes": [],
+      "definition": "Mine safety violations, citations, or penalties from MSHA requiring corrective action or fines.",
+      "positive_terms": [
+        "mine safety violation"
+      ],
+      "required_terms": [],
+      "primary_category": "risk_events",
+      "secondary_category": "security_and_safety",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "mine_closure",
+      "category": "risk_events",
+      "item_codes": [],
+      "definition": "Mining operations closure due to safety concerns or violation patterns with production impact.",
+      "positive_terms": [
+        "mine closure"
+      ],
+      "required_terms": [],
+      "primary_category": "risk_events",
+      "secondary_category": "security_and_safety",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "auditor_resignation",
+      "category": "regulatory_and_compliance",
+      "item_codes": [],
+      "definition": "Independent auditor resignation with date and any disagreements.",
+      "positive_terms": [
+        "auditor resignation"
+      ],
+      "required_terms": [],
+      "primary_category": "regulatory_and_compliance",
+      "secondary_category": "auditor_matters",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "auditor_dismissal",
+      "category": "regulatory_and_compliance",
+      "item_codes": [],
+      "definition": "Independent auditor dismissal with reasons and reportable events.",
+      "positive_terms": [
+        "auditor dismissal"
+      ],
+      "required_terms": [],
+      "primary_category": "regulatory_and_compliance",
+      "secondary_category": "auditor_matters",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "new_auditor_engagement",
+      "category": "regulatory_and_compliance",
+      "item_codes": [],
+      "definition": "New auditor engagement with prior consultations and change disclosures.",
+      "positive_terms": [
+        "new auditor engagement"
+      ],
+      "required_terms": [],
+      "primary_category": "regulatory_and_compliance",
+      "secondary_category": "auditor_matters",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "auditor_disagreement",
+      "category": "regulatory_and_compliance",
+      "item_codes": [],
+      "definition": "Disagreements with auditors on accounting principles, disclosures, or audit scope.",
+      "positive_terms": [
+        "auditor disagreement"
+      ],
+      "required_terms": [],
+      "primary_category": "regulatory_and_compliance",
+      "secondary_category": "auditor_matters",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "listing_deficiency_notice",
+      "category": "regulatory_and_compliance",
+      "item_codes": [],
+      "definition": "Notice of failure to satisfy continued listing requirements with cure period.",
+      "positive_terms": [
+        "listing deficiency notice"
+      ],
+      "required_terms": [],
+      "primary_category": "regulatory_and_compliance",
+      "secondary_category": "exchange_listing",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "listing_compliance_regained",
+      "category": "regulatory_and_compliance",
+      "item_codes": [],
+      "definition": "Regained listing compliance after previous deficiency notice.",
+      "positive_terms": [
+        "listing compliance regained"
+      ],
+      "required_terms": [],
+      "primary_category": "regulatory_and_compliance",
+      "secondary_category": "exchange_listing",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "delisting_determination",
+      "category": "regulatory_and_compliance",
+      "item_codes": [],
+      "definition": "Exchange determination to delist securities with effective date and reasons.",
+      "positive_terms": [
+        "delisting determination"
+      ],
+      "required_terms": [],
+      "primary_category": "regulatory_and_compliance",
+      "secondary_category": "exchange_listing",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "listing_transfer",
+      "category": "regulatory_and_compliance",
+      "item_codes": [],
+      "definition": "Transfer between exchanges or market tiers, or initial listing approval.",
+      "positive_terms": [
+        "listing transfer"
+      ],
+      "required_terms": [],
+      "primary_category": "regulatory_and_compliance",
+      "secondary_category": "exchange_listing",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "voluntary_delisting",
+      "category": "regulatory_and_compliance",
+      "item_codes": [],
+      "definition": "Voluntary decision to delist with rationale and alternative trading arrangements.",
+      "positive_terms": [
+        "voluntary delisting"
+      ],
+      "required_terms": [],
+      "primary_category": "regulatory_and_compliance",
+      "secondary_category": "exchange_listing",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "abs_structural_change",
+      "category": "regulatory_and_compliance",
+      "item_codes": [],
+      "definition": "Material changes to ABS structure including servicer/trustee replacement, credit enhancement modification, or trust document amendments.",
+      "positive_terms": [
+        "abs structural change"
+      ],
+      "required_terms": [],
+      "primary_category": "regulatory_and_compliance",
+      "secondary_category": "asset_backed_securities",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "abs_distribution_failure",
+      "category": "regulatory_and_compliance",
+      "item_codes": [],
+      "definition": "Failure to make required ABS distribution with missed amount, reasons, and expected remediation.",
+      "positive_terms": [
+        "abs distribution failure"
+      ],
+      "required_terms": [],
+      "primary_category": "regulatory_and_compliance",
+      "secondary_category": "asset_backed_securities",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "shareholder_meeting_notice",
+      "category": "shareholder_activity",
+      "item_codes": [],
+      "definition": "Annual or special meeting announcement with dates, agenda, and record date.",
+      "positive_terms": [
+        "shareholder meeting notice"
+      ],
+      "required_terms": [],
+      "primary_category": "shareholder_activity",
+      "secondary_category": "shareholder_meetings",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "annual_meeting_results",
+      "category": "shareholder_activity",
+      "item_codes": [],
+      "definition": "Annual meeting results including elections, ratifications, and proposal outcomes.",
+      "positive_terms": [
+        "annual meeting results"
+      ],
+      "required_terms": [],
+      "primary_category": "shareholder_activity",
+      "secondary_category": "shareholder_meetings",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "special_meeting_results",
+      "category": "shareholder_activity",
+      "item_codes": [],
+      "definition": "Special meeting results on mergers, charter amendments, or other significant actions.",
+      "positive_terms": [
+        "special meeting results"
+      ],
+      "required_terms": [],
+      "primary_category": "shareholder_activity",
+      "secondary_category": "shareholder_meetings",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "activist_investor_campaign",
+      "category": "shareholder_activity",
+      "item_codes": [],
+      "definition": "Activist engagement including demands, proxy contests, settlements, or board nominations.",
+      "positive_terms": [
+        "activist investor campaign"
+      ],
+      "required_terms": [],
+      "primary_category": "shareholder_activity",
+      "secondary_category": "shareholder_activism",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "shareholder_proposal_outcome",
+      "category": "shareholder_activity",
+      "item_codes": [],
+      "definition": "Shareholder proposal outcomes with support levels and management response.",
+      "positive_terms": [
+        "shareholder proposal outcome"
+      ],
+      "required_terms": [],
+      "primary_category": "shareholder_activity",
+      "secondary_category": "shareholder_activism",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "director_nomination",
+      "category": "shareholder_activity",
+      "item_codes": [],
+      "definition": "Shareholder director nominations under proxy access or advance notice bylaws.",
+      "positive_terms": [
+        "director nomination"
+      ],
+      "required_terms": [],
+      "primary_category": "shareholder_activity",
+      "secondary_category": "shareholder_activism",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "investor_presentation",
+      "category": "shareholder_activity",
+      "item_codes": [],
+      "definition": "Investor presentations, conference materials, or earnings call supplements disclosed for broad dissemination.",
+      "positive_terms": [
+        "investor presentation"
+      ],
+      "required_terms": [],
+      "primary_category": "shareholder_activity",
+      "secondary_category": "investor_communications",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "business_update",
+      "category": "shareholder_activity",
+      "item_codes": [],
+      "definition": "Business performance, market conditions, or operational updates communicated to investors.",
+      "positive_terms": [
+        "business update"
+      ],
+      "required_terms": [],
+      "primary_category": "shareholder_activity",
+      "secondary_category": "investor_communications",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "capital_allocation_update",
+      "category": "shareholder_activity",
+      "item_codes": [],
+      "definition": "Capital allocation strategy, financial plan, or investment priorities communicated to investment community.",
+      "positive_terms": [
+        "capital allocation update"
+      ],
+      "required_terms": [],
+      "primary_category": "shareholder_activity",
+      "secondary_category": "investor_communications",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "trading_plan_10b5_1",
+      "category": "shareholder_activity",
+      "item_codes": [],
+      "definition": "Rule 10b5-1 trading plan adoption, modification, or termination by officers, directors, or affiliates.",
+      "positive_terms": [
+        "trading plan 10b5 1"
+      ],
+      "required_terms": [],
+      "primary_category": "shareholder_activity",
+      "secondary_category": "insider_trading",
+      "taxonomy": "1.0"
+    },
+    {
+      "event_type": "benefit_plan_blackout",
+      "category": "shareholder_activity",
+      "item_codes": [],
+      "definition": "Blackout period notice during which benefit plan trading will be suspended.",
+      "positive_terms": [
+        "benefit plan blackout"
+      ],
+      "required_terms": [],
+      "primary_category": "shareholder_activity",
+      "secondary_category": "insider_trading",
+      "taxonomy": "1.0"
+    }
+  ]
+}
