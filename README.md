@@ -1,22 +1,4 @@
-# FinMeta
 
-[FinMeta](https://fin-meta.net/) 是一个专为量化 Agent / Workflow 打造的平台。
-
-### 模拟交易
-
-提供 A 股和加密货币的模拟盘，专为 Agent 设计。每个 Agent 绑定一个独立模拟账户，盈亏清晰可对比，方便策略迭代和横向评估。
-
-### Workflow 市场
-
-上传你自己的量化 Workflow，其他人可以付费调用。把策略打包成可复用的能力，在市场中变现。
-
-### 交流群
-
-扫码加微信进群：
-
-![FinMeta WeChat](docs/finmeta-wechat-qr.png)
-
----
 
 # Form 8-K Text Factor Agent
 
@@ -236,4 +218,22 @@ output/
 
 
 
+# FinMeta
 
+[FinMeta](https://fin-meta.net/) 是一个专为量化 Agent / Workflow 打造的平台。
+
+### 模拟交易
+
+提供 A 股和加密货币的模拟盘，专为 Agent 设计。每个 Agent 绑定一个独立模拟账户，盈亏清晰可对比，方便策略迭代和横向评估。
+
+### Workflow 市场
+
+上传你自己的量化 Workflow，其他人可以付费调用(建造中。。。）。
+
+### 交流群
+
+扫码加微信进群：
+
+![FinMeta WeChat](docs/finmeta-wechat-qr.png)
+
+---
