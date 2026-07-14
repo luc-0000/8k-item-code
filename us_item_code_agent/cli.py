@@ -14,13 +14,13 @@ from .taxonomy import load_taxonomy
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Extract grounded fine-grained text factors from a Form 8-K filing.")
     parser.add_argument("--ticker", required=True, help="Ticker to fetch the latest 8-K from SEC EDGAR, for example AAPL.")
-    parser.add_argument("--taxonomy", type=Path, help="Optional taxonomy JSON path.")
-    parser.add_argument("--grounding-threshold", type=float, default=0.40)
-    parser.add_argument("--min-quality-score", type=int, default=1)
+    parser.add_argument("--taxonomy", type=Path, help=argparse.SUPPRESS)
+    parser.add_argument("--grounding-threshold", type=float, default=0.40, help=argparse.SUPPRESS)
+    parser.add_argument("--min-quality-score", type=int, default=1, help=argparse.SUPPRESS)
     parser.add_argument("--start-date", help="Minimum SEC filing date, YYYY-MM-DD.")
     parser.add_argument("--end-date", help="Maximum SEC filing date, YYYY-MM-DD.")
     parser.add_argument("--limit", type=int, default=100, help="Maximum number of 8-K filings to process when dates are provided.")
-    parser.add_argument("--download-dir", type=Path, default=Path(".runtime/sec"), help="Directory for downloaded SEC filings.")
+    parser.add_argument("--download-dir", type=Path, default=Path(".runtime/sec"), help=argparse.SUPPRESS)
     return parser.parse_args()
 
 

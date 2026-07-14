@@ -25,7 +25,7 @@ For the official Form 8-K item-code list and the full 119-label taxonomy, see `d
 Run from this directory:
 
 ```bash
-cd /Users/lu/development/fintools_all/workflows/us-item-code
+cd /Users/lu/development/fintools_all/workflows/8k-item-code
 python3 -m us_item_code_agent --ticker AAPL
 ```
 
@@ -39,22 +39,6 @@ The downloaded SEC filing is cached under:
 
 ```text
 .runtime/sec/
-```
-
-## Configuration
-
-SEC automated access requires a User-Agent. The agent has a default value for local use, but production usage should set `SEC_USER_AGENT`.
-
-Create or edit `.env` for local diagnostics, or export it in the shell:
-
-```bash
-export SEC_USER_AGENT="your-app-name/0.1 your-email@example.com"
-```
-
-The Massive API key is only needed for the comparison script, not for the normal SEC-based agent run:
-
-```bash
-export MASSIVE_API_KEY="..."
 ```
 
 ## Common Commands
@@ -84,18 +68,6 @@ python3 -m us_item_code_agent \
   --limit 10
 ```
 
-Use a stricter minimum quality score:
-
-```bash
-python3 -m us_item_code_agent --ticker AAPL --min-quality-score 4
-```
-
-Use a custom taxonomy file with the same shape as the bundled taxonomy:
-
-```bash
-python3 -m us_item_code_agent --ticker AAPL --taxonomy path/to/taxonomy.json
-```
-
 ## CLI Parameters
 
 Required:
@@ -107,10 +79,6 @@ Optional:
 - `--start-date`: minimum SEC filing date, in `YYYY-MM-DD` format.
 - `--end-date`: maximum SEC filing date, in `YYYY-MM-DD` format.
 - `--limit`: maximum number of Form 8-K filings to process when a date range is provided. Default: `100`.
-- `--taxonomy`: optional taxonomy JSON path. Defaults to `us_item_code_agent/taxonomy.default.json`.
-- `--grounding-threshold`: quote grounding threshold. Default: `0.40`.
-- `--min-quality-score`: minimum score to keep. Default: `1`.
-- `--download-dir`: directory for downloaded SEC filings. Default: `.runtime/sec`.
 
 The public CLI intentionally does not require CIK or accession number. Users typically know the ticker and may optionally provide a date range. Internally, the agent resolves the ticker to CIK and uses SEC filing metadata to select filings.
 
@@ -160,26 +128,6 @@ Field notes:
 - `quality_score` is the independent rule-based grader score from 1 to 5.
 - `factor_value` is `quality_score / 5`.
 
-## Validate The Agent
-
-Run the unit tests:
-
-```bash
-python3 -m unittest tests/test_agent.py -q
-```
-
-Run a Massive-vs-local comparison sample, if `MASSIVE_API_KEY` is configured:
-
-```bash
-python3 tests/compare_massive_agent.py \
-  --sample-size 30 \
-  --massive-limit 300 \
-  --json-output tests/reports/massive_agent_comparison_30.json \
-  --md-output tests/reports/massive_agent_comparison_30.md
-```
-
-The comparison script is diagnostic. It helps identify method-level gaps by comparing Massive disclosure labels with the local agent's labels for the same SEC filings. Do not use it to tune rules to specific tickers or accession numbers.
-
 ## Repository Layout
 
 ```text
@@ -193,10 +141,8 @@ us_item_code_agent/
   taxonomy.py              Taxonomy loader and item-code mapping
 
 tests/
-  compare_massive_agent.py Massive comparison diagnostics
   test_agent.py            Regression tests
   fixtures/                Test-only SEC fixtures and expected sample output
-  reports/                 Diagnostic comparison reports
 
 docs/
   8k-item-codes-and-taxonomy-draft.md  Item-code reference and full taxonomy
@@ -210,29 +156,26 @@ output/
 
 ## Notes
 
-- Normal agent operation only uses SEC EDGAR and does not require Massive.
-- SEC EDGAR is free to access, but automated requests should include a meaningful User-Agent.
-- `output/`, `.runtime/`, and `tests/reports/` are generated artifacts and are ignored by git.
+- `output/` and `.runtime/` are generated artifacts and are ignored by git.
 - Test-only filings and expected sample outputs live under `tests/fixtures/`.
 - The bundled extractor is intentionally method-oriented. Rule changes should generalize across filing styles and event families, not fit individual companies or filings.
 
 
-
 # FinMeta
 
-[FinMeta](https://fin-meta.net/) 是一个专为量化 Agent / Workflow 打造的平台。
+[FinMeta](https://fin-meta.net/) is a platform for quantitative agents and workflows.
 
-### 模拟交易
+### Simulation Trading
 
-提供 A 股和加密货币的模拟盘，专为 Agent 设计。每个 Agent 绑定一个独立模拟账户，盈亏清晰可对比，方便策略迭代和横向评估。
+FinMeta provides A-share and crypto simulation trading accounts designed for agents. Each agent can use an independent simulated account, making PnL easy to compare across strategy iterations.
 
-### Workflow 市场
+### Workflow Marketplace
 
-上传你自己的量化 Workflow，其他人可以付费调用(建造中。。。）。
+You will be able to publish quantitative workflows for paid usage by other users, turning reusable strategy capabilities into marketplace products.
 
-### 交流群
+### WeChat Group
 
-扫码加微信进群：
+Scan the QR code to join the FinMeta WeChat group:
 
 ![FinMeta WeChat](docs/finmeta-wechat-qr.png)
 
