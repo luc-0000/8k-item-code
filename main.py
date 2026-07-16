@@ -17,23 +17,28 @@ from us_item_code_agent.taxonomy import load_taxonomy
 def handler(event, context):
     """FC managed runtime HTTP trigger handler.
 
-    event is FC HTTP trigger v1 format: JSON with version, rawPath, headers,
-    queryParameters, body (the body field contains the actual request body as
-    a JSON-encoded string).
+    event is FC HTTP trigger v1 format: JSON-encoded string or bytes
+    containing {version, rawPath, headers, queryParameters, body}.
+    The actual request payload is nested inside the 'body' field.
     """
     try:
         if isinstance(event, bytes):
             event = event.decode('utf-8')
         if isinstance(event, str):
             event = json.loads(event)
-        # At this point event is a dict with 'body' containing the actual payload
         body = json.loads(event.get('body', '{}'))
     except (json.JSONDecodeError, TypeError, AttributeError) as e:
-        return {'statusCode': 400, 'body': json.dumps({'error': f'Invalid JSON: {e}'})}
+        return {
+            'statusCode': 400,
+            'body': json.dumps({'error': f'Invalid request body: {e}'}),
+        }
 
     ticker = body.get('ticker', '').strip().upper()
     if not ticker:
-        return {'statusCode': 400, 'body': json.dumps({'error': 'Missing required field: ticker'})}
+        return {
+            'statusCode': 400,
+            'body': json.dumps({'error': 'Missing required field: ticker'}),
+        }
 
     try:
         config = ExtractionConfig()
@@ -41,7 +46,10 @@ def handler(event, context):
         client = SecClient(user_agent=os.environ.get('SEC_USER_AGENT', DEFAULT_SEC_USER_AGENT))
         filing = client.recent_8k_filings(ticker=ticker, limit=1)
         if not filing:
-            return {'statusCode': 404, 'body': json.dumps({'error': f'No 8-K filing found for {ticker}'})}
+            return {
+                'statusCode': 404,
+                'body': json.dumps({'error': f'No 8-K filing found for {ticker}'}),
+            }
 
         filing = filing[0]
         source_path = client.download_filing(filing, Path('/tmp/sec'))
