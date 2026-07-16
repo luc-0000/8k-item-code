@@ -1,0 +1,7 @@
+handler: main.handler
+runtime: python3.12
+input_schema:
+  ticker:
+    type: string
+    required: true
+    description: "US stock ticker symbol, e.g. AAPL"

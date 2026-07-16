@@ -76,7 +76,7 @@ def main() -> None:
         "filings": filing_results,
     }
     suffix = "latest" if not date_filtered else f"{args.start_date or 'begin'}_to_{args.end_date or 'latest'}"
-    output_path = Path("output") / f"{args.ticker.upper()}_{suffix}_8k_text_factors.json"
+    output_path = Path("log") / f"{args.ticker.upper()}_{suffix}_8k_text_factors.json"
     output_path.parent.mkdir(parents=True, exist_ok=True)
     output_path.write_text(json.dumps(result, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(json.dumps(result, indent=2, ensure_ascii=False))
