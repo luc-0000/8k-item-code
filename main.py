@@ -15,9 +15,11 @@ from us_item_code_agent.taxonomy import load_taxonomy
 
 
 def handler(event, context):
-    """FC managed runtime handler. event is API Gateway v2 HTTP trigger format."""
+    """FC managed runtime HTTP trigger handler. event is raw request body bytes."""
     try:
-        body = json.loads(event.get('body', '{}'))
+        if isinstance(event, bytes):
+            event = event.decode('utf-8')
+        body = json.loads(event) if isinstance(event, str) else event
     except (json.JSONDecodeError, TypeError):
         return {'statusCode': 400, 'body': json.dumps({'error': 'Invalid JSON body'})}
 
