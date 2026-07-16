@@ -4,6 +4,7 @@ import json
 import os
 import sys
 import traceback
+from pathlib import Path
 
 # Add the repo root to path so us_item_code_agent can be imported
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -17,11 +18,16 @@ from us_item_code_agent.taxonomy import load_taxonomy
 def handler(event, context):
     """FC managed runtime HTTP trigger handler. event is raw request body bytes."""
     try:
+        # FC passes raw bytes for HTTP POST body; API Gateway passes parsed dict
         if isinstance(event, bytes):
             event = event.decode('utf-8')
-        body = json.loads(event) if isinstance(event, str) else event
-    except (json.JSONDecodeError, TypeError):
-        return {'statusCode': 400, 'body': json.dumps({'error': 'Invalid JSON body'})}
+        if isinstance(event, str):
+            body = json.loads(event)
+        else:
+            # API Gateway v2 format: {'headers':..., 'body': '...', ...}
+            body = json.loads(event.get('body', '{}'))
+    except (json.JSONDecodeError, TypeError) as e:
+        return {'statusCode': 400, 'body': json.dumps({'error': f'Invalid JSON body: {e}'})}
 
     ticker = body.get('ticker', '').strip().upper()
     if not ticker:
