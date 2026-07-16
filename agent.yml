@@ -1,4 +1,4 @@
-handler: main.handler
+handler: handler.handler
 runtime: python3.12
 input_schema:
   ticker:
